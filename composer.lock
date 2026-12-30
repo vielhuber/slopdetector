@@ -402,16 +402,16 @@
         },
         {
             "name": "vielhuber/simplemcp",
-            "version": "1.1.9",
+            "version": "1.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vielhuber/simplemcp.git",
-                "reference": "e04887dd1198422ffba9ee4bdf272ad9b388d5fb"
+                "reference": "ff876d46a8dd618d71b126e28cf228fdd34f80e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vielhuber/simplemcp/zipball/e04887dd1198422ffba9ee4bdf272ad9b388d5fb",
-                "reference": "e04887dd1198422ffba9ee4bdf272ad9b388d5fb",
+                "url": "https://api.github.com/repos/vielhuber/simplemcp/zipball/ff876d46a8dd618d71b126e28cf228fdd34f80e5",
+                "reference": "ff876d46a8dd618d71b126e28cf228fdd34f80e5",
                 "shasum": ""
             },
             "require": {
@@ -434,10 +434,10 @@
             "description": "Simple php mcp server with auto-discovery and totp auth.",
             "support": {
                 "issues": "https://github.com/vielhuber/simplemcp/issues",
-                "source": "https://github.com/vielhuber/simplemcp/tree/1.1.9"
+                "source": "https://github.com/vielhuber/simplemcp/tree/1.2.1"
             },
-            "time": "2026-11-19T06:24:06+00:00",
-            "published-time": "2026-11-19T06:25:50+00:00"
+            "time": "2026-12-30T05:54:00+00:00",
+            "published-time": "2026-12-30T05:54:10+00:00"
         },
         {
             "name": "vlucas/phpdotenv",

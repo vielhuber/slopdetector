@@ -1,7 +1,7 @@
 {
     "devDependencies": {
-        "prettier": ">=3",
-        "@prettier/plugin-php": ">=0.26"
+        "@prettier/plugin-php": ">=0.26",
+        "prettier": ">=3"
     },
-    "version": "1.0.5"
+    "version": "1.0.6"
 }
